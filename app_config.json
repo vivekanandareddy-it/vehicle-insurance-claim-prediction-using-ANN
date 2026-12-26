@@ -1,0 +1,36 @@
+{
+  "positions": [
+    13,
+    10,
+    9,
+    15,
+    7,
+    2,
+    1,
+    16,
+    3,
+    4
+  ],
+  "features": [
+    "DRIVING_EXPERIENCE",
+    "AGE",
+    "PAST_ACCIDENTS",
+    "INCOME",
+    "SPEEDING_VIOLATIONS",
+    "VEHICLE_OWNERSHIP",
+    "CREDIT_SCORE",
+    "VEHICLE_YEAR",
+    "MARRIED",
+    "CHILDREN"
+  ],
+  "medians": {
+    "CREDIT_SCORE": 0.5250327586154788,
+    "ANNUAL_MILEAGE": 12000.0
+  },
+  "metrics": {
+    "Accuracy": 0.8215,
+    "Precision": 0.6835106382978723,
+    "Recall": 0.8120063191153238,
+    "F1 score": 0.7422382671480144
+  }
+}

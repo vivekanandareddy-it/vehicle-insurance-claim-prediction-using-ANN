@@ -1,0 +1,6 @@
+streamlit>=1.50
+tensorflow
+scikit-learn
+pandas
+numpy
+joblib
